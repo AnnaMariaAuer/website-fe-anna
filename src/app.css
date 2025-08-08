@@ -1,0 +1,11 @@
+:root {
+	--primary-color: #ff0;
+	--color-on-primary: #000;
+	--secondary-color: #cf3476;
+	--focus-outline: #feff7a;
+}
+
+body {
+	background-color: #000;
+	color: #fff;
+}
